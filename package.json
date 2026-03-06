@@ -1,0 +1,61 @@
+{
+  "name": "devshield",
+  "version": "0.1.0",
+  "description": "AI-powered security and quality toolkit for your code editor — code review, security scanning, migration safety, API drift detection, and agent coordination in one MCP server",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "devshield": "./dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "mcp": "node dist/server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@mrzadexinho/codeguard": "^1.2.0",
+    "@mrzadexinho/scanline": "^0.2.0",
+    "@mrzadexinho/migratoor": "^0.1.0",
+    "@mrzadexinho/docguard": "^0.1.0",
+    "orchestr8-mcp": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "security",
+    "code-review",
+    "migration",
+    "api-docs",
+    "developer-tools",
+    "ai",
+    "claude",
+    "cursor",
+    "devtools",
+    "linter",
+    "static-analysis"
+  ],
+  "author": "Idris Idriszade",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrzadexinho/devshield.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mrzadexinho/devshield/issues"
+  },
+  "homepage": "https://github.com/mrzadexinho/devshield#readme"
+}
